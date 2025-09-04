@@ -1,0 +1,17 @@
+services:
+  db:
+    # Official Postgres image (latest tag is fine for local dev; pin a version for CI/prod, e.g. 16)
+    image: postgres:latest
+
+    # Host:Container → exposes Postgres on localhost:5544
+    ports:
+      - "5544:5432"
+
+    # Restart strategy for local dev; container restarts if it crashes
+    restart: always
+
+    # Minimal required env for Postgres. For real deployments, avoid hardcoding.
+    environment:
+      POSTGRES_PASSWORD: changeinprod!   # TODO: use a secret in CI/prod
+      # POSTGRES_USER: postgres          # (defaults to 'postgres')
+      # POSTGRES_DB: postgres            # (defaults to 'postgres')

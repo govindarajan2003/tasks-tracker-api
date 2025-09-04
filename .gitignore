@@ -1,0 +1,94 @@
+# =========================
+# Build outputs
+# =========================
+**/target/
+**/build/
+out/
+
+# If you also build standalone artifacts outside target (rare), ignore them too:
+*.jar
+*.war
+*.ear
+
+# =========================
+# Maven Wrapper
+# =========================
+# Keep the wrapper JAR committed so fresh clones can run ./mvnw without Maven installed.
+# (Do NOT ignore .mvn/wrapper/maven-wrapper.jar)
+# No ignores needed for .mvn/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+!.env.example
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+spring.log
+logs/
+*.pid
+*.seed
+*.out
+
+# Java crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# =========================
+# Test reports / Coverage
+# =========================
+**/surefire-reports/
+**/failsafe-reports/
+**/test-results/
+jacoco.exec
+**/jacoco-report.html
+site/
+
+# =========================
+# IDEs
+# =========================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated
+.factorypath
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS cruft / Editor backups
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.orig
+*~
+
+# =========================
+# Docker / Dev data (optional)
+# Uncomment if you create local volumes or bind mounts
+# =========================
+# pgdata/
+# data/
+# tmp/
